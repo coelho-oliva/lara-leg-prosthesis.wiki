@@ -14,6 +14,7 @@
 Read the datasheet on Pin Configuration. Place and name them; then change their properties depending on their functionalities.
 
 Reference: Autodesk [tutorial, part 2](https://www.autodesk.com/products/eagle/blog/library-basics-part-2-creating-first-symbol-autodesk-eagle/)
+
 **Device**
 
 Device is the union of symbols and packages.
