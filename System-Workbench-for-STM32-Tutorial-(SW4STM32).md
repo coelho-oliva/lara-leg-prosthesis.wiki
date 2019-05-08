@@ -40,6 +40,7 @@
 ## Para rodar a aplicação:
 Em modo de debug:
 * Após dar Build, ir em Run->Debug as-> ac6 application. O dispositivo deve estar conectado. 
+
 Ou:
 * Run project para executar sem o Serial Wire debug.
 
