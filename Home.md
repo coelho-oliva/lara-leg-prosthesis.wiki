@@ -1,3 +1,4 @@
-Welcome to the lara-leg-prosthesis wiki!
+Bem vindo à página de documentação do projeto 'lara-leg-prosthesis'!
 
-Here there should be all the documentation used in the project, from installation to how to set each part.
+Aqui se encontra a documentação referente ao projeto, desde instalações até como configurar cada parte.
+//Here there should be all the documentation used in the project, from installation to how to set each part.
