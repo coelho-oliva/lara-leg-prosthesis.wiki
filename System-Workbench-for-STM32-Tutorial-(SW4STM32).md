@@ -39,9 +39,9 @@
  
 ## Para rodar a aplicação:
 Em modo de debug:
-*Após dar Build, ir em Run->Debug as-> ac6 application. O dispositivo deve estar conectado. 
+* Após dar Build, ir em Run->Debug as-> ac6 application. O dispositivo deve estar conectado. 
 Ou:
-*Run project para executar sem o Serial Wire debug.
+* Run project para executar sem o Serial Wire debug.
 
 ## Observação
 Para acessar o tutorial de configuração de ambiente (instalação de software e drivers necesários), referir-se ao link: https://github.com/lara-unb/bluepill-STM32F103/blob/master/install_windows.md
