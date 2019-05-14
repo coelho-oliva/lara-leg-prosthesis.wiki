@@ -11,9 +11,9 @@ Dessa forma, no System Workbench for STM32, pode-se configurar os registradores 
 
 Os cálculos utilizados são de acordo com o seguinte:
 
-Frequência do sinal PWM: 72kHz
-Passos do sinal PWM: 100
-Frequência do contador:
+1. Frequência do sinal PWM: 72kHz
+2. Passos do sinal PWM: 100
+3. Frequência do contador:
 
 Frequência do contador = (frequência do PWM) * (passos do PWM) = 72k * 100 = 7.2Mhz
 
@@ -26,7 +26,7 @@ Frequência do TIMER = frequência do TIMER escolhido (no caso, pode ser configu
 
 Prescaler = 72Mhz/7.2Mhz -1 = 9
 
-5.  Valor de ARR (Autoreload Register):
+5. Valor de ARR (Autoreload Register):
 
 ARR = Passos do PWM - 1 = 99
 
@@ -34,7 +34,6 @@ Tais valores de Prescaler e ARR podem ser configurados no ambiente STM32CubeMX.
 
 No código, utiliza-se O código abaixo para inicialização do sinal PWM no timer e canal correspondentes e ajuste de duty cycle.
 
-` HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // pwm no timer2 e no canal 2 (PA1)
+>HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // pwm no timer2 e no canal 2 (PA1)
 
-  TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR
-`
+>TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR
