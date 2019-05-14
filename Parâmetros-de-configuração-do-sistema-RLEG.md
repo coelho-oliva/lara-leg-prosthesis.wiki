@@ -11,8 +11,8 @@ Dessa forma, no System Workbench for STM32, pode-se configurar os registradores 
 
 Os cálculos utilizados são de acordo com o seguinte:
 
-1. Frequência do sinal PWM: 72kHz
-2. Passos do sinal PWM: 100
+1. Frequência do sinal PWM (desejado): 72kHz
+2. Passos do sinal PWM (desejado): 100
 3. Frequência do contador:
 
 Frequência do contador = (frequência do PWM) * (passos do PWM) = 72k * 100 = 7.2Mhz
