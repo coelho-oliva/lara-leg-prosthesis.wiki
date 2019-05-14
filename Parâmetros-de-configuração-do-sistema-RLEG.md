@@ -1,6 +1,6 @@
 Este tutorial oferece as configurações aplicadas às diferentes interfaces de comunicação e demais pinos (PWM, analógico, etc) para o correto funcionamento do sistema. Explicita, ainda, equações de interesse que explicam a utilização de tais parâmetros, assim como o motivo de sua escolha.
 
-# Configuração do sinal PWM (Pulse-Width Modulation)
+## Configuração do sinal PWM (Pulse-Width Modulation)
 Os dois parâmetros fundamentais de ajuste correspondem à **frequência** do sinal gerado e ao seu **ciclo de trabalho** (duty cycle).
 
 A frequência do sinal PWM escolhido deve ser rápida o suficiente para não causar alterações perceptíveis na atuação do pistão magnetoreológico. Ainda, deve ser alta o suficiente para que possa-se utilizar um filtro passa-baixas razoável para filtragem do sinal efetivo de corrente que é aplicado ao pistão, por meio do sensor de corrente utilizado. 
