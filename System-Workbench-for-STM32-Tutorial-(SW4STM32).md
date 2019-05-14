@@ -3,7 +3,7 @@
 ## Novo projeto:
 * Clicar no símbolo do canto superior direito do STM32CubeMX.
 * Depois, clicar em New project -> Start my project from MCU.
-* Selecionar opção STM32F103C8 e “Start project” no canto superior direito na janela.
+* Selecionar opção STM32F103C8Tx e “Start project” no canto superior direito na janela.
 
 ## Configuração de pinos:
 * Configurar pino PC13 para GPIO Output: clicar no pino da imagem correspondente, e selecionar GPIO_Output. Esse pino corresponde ao LED que será utilizado e é acoplado à Blue Pill.
