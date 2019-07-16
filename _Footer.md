@@ -1,1 +1,0 @@
-Cheque as páginas ao lado para maiores informações sobre a execução do projeto!
