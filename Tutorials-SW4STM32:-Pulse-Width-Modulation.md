@@ -25,9 +25,11 @@ As for an example, one can use:
 PWM_FREQUENCY: 72 Khz
 PWM_STEPS: 100
 
+[comment]: <> (This is a comment, it will not be included)
+[comment]: <> (in  the output file unless you use it in)
+[comment]: <> (a reference style link.)
 
-
-<Os cálculos utilizados são de acordo com o seguinte:
+Os cálculos utilizados são de acordo com o seguinte:
 
 Frequência do sinal PWM (desejado): 72kHz
 Passos do sinal PWM (desejado): 100
@@ -50,4 +52,4 @@ No código, utiliza-se O código abaixo para inicialização do sinal PWM no tim
 
 HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // pwm no timer2 e no canal 2 (PA1)
 
-TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR>
+TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR
