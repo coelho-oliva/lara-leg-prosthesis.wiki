@@ -53,3 +53,5 @@ In the generated code, the CRR register can be set to define dutycycle. As a PWM
 
 `TIM2->CCR2 = 50; //duty cycle of 50% when using 100 PWM steps.`
 
+The system reference manual for timers of the STM32 board can be found [here](https://www.st.com/content/ccc/resource/technical/document/application_note/54/0f/67/eb/47/34/45/40/DM00042534.pdf/files/DM00042534.pdf/jcr:content/translations/en.DM00042534.pdf).
+
