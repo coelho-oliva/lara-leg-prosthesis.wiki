@@ -4,7 +4,7 @@ The two fundamental variables for a PWM signal generation correspond to its duty
 
 The defined frequency must be high enough that the actuator (LORD piston) response perceives it as a constant input signal. Also, a high frequency must be choosen so that the capacitor added to the low-pass filter on the current sensor output pin is of a reasonable value. Yet, a frequency of less than 100Khz must be used, as that is the maximum frequency of singnal generation on the output of the current driver component.
 
-For definining the variables of PWM generation, two registers of the STM32 board can be configured on the SW4STM32 enviroment: ARR and CRR. Check this link for detailed information(http://www.micromouseonline.com/2016/02/06/pwm-basics-on-the-stm32-general-purpose-timers/). 
+For definining the variables of PWM generation, two registers of the STM32 board can be configured on the SW4STM32 enviroment: ARR and CRR. Check [this link](http://www.micromouseonline.com/2016/02/06/pwm-basics-on-the-stm32-general-purpose-timers/) for detailed information. 
 
 Os cálculos utilizados são de acordo com o seguinte:
 
