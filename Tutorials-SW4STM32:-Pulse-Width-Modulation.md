@@ -2,11 +2,32 @@ Pulse-Width Modulation Configuration Parameters
 
 The two fundamental variables for a PWM signal generation correspond to its duty cycle and frequency.
 
-The defined frequency must be high enough that the actuator (LORD piston) response perceives it as a constant input signal. Also, a high frequency must be choosen so that the capacitor added to the low-pass filter on the current sensor output pin is of a reasonable value. Yet, a frequency of less than 100Khz must be used, as that is the maximum frequency of singnal generation on the output of the current driver component.
+The defined frequency must be high enough that the actuator (LORD piston) response perceives it as a constant input signal. Also, a high frequency must be choosen so that the capacitor added to the low-pass filter on the current sensor output pin is of a reasonable value. Yet, a frequency of less than 100 khz must be used, as that is the maximum frequency of singnal generation on the output of the current driver component.
 
-For definining the variables of PWM generation, two registers of the STM32 board can be configured on the SW4STM32 enviroment: ARR and CRR. Check [this link](http://www.micromouseonline.com/2016/02/06/pwm-basics-on-the-stm32-general-purpose-timers/) for detailed information. 
+For definining the variables of PWM generation, two registers of the STM32 board can be configured on the SW4STM32 enviroment: ARR (Auto-reload register) and CRR (Capture/Compare register). Check [this link](http://www.micromouseonline.com/2016/02/06/pwm-basics-on-the-stm32-general-purpose-timers/) for detailed information. 
 
-Os cálculos utilizados são de acordo com o seguinte:
+Aditionally, as for the duty cycle definition, a value of PWM resolution must be defined. That means the lowest possible increase in the value of the duty cycle. The PWM reslution, or steps, is set according to the ARR value, as in:
+
+ARR = PWM_STEPS - 1
+
+The frequency of the PWM signal is then defined by the relation:
+
+PWM_FREQUENCY = COUNTER_FREQUENCY/(PWM_STEPS)
+
+where the frequency of the counter is defined by:
+
+COUNTER_FREQUENCY = (TIMER_FREQUENCY)/(PRESCALER + 1) 
+
+The prescaler value is a scaling value that can be defined in the STMCubeMX enviroment.
+
+As for an example, one can use:
+
+PWM_FREQUENCY: 72 Khz
+PWM_STEPS: 100
+
+
+
+<Os cálculos utilizados são de acordo com o seguinte:
 
 Frequência do sinal PWM (desejado): 72kHz
 Passos do sinal PWM (desejado): 100
@@ -29,4 +50,4 @@ No código, utiliza-se O código abaixo para inicialização do sinal PWM no tim
 
 HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // pwm no timer2 e no canal 2 (PA1)
 
-TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR
+TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR>
