@@ -49,3 +49,8 @@ No código, utiliza-se O código abaixo para inicialização do sinal PWM no tim
 HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // pwm no timer2 e no canal 2 (PA1)
 
 TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR
+
+<!---
+your comment goes here
+and here
+-->
