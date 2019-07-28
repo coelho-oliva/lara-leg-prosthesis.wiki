@@ -12,45 +12,43 @@ ARR = PWM_STEPS - 1
 
 The frequency of the PWM signal is then defined by the relation:
 
-PWM_FREQUENCY = COUNTER_FREQUENCY/(PWM_STEPS)
+PWM_FREQUENCY = COUNTER_FREQUENCY/(PWM_STEPS),
 
 where the frequency of the counter is defined by:
 
-COUNTER_FREQUENCY = (TIMER_FREQUENCY)/(PRESCALER + 1) 
+COUNTER_FREQUENCY = (TIMER_FREQUENCY)/(PRESCALER + 1).
+
+The timer frequency is set according to the chosen source. The board clock can be used for this purpose.
 
 The prescaler value is a scaling value that can be defined in the STMCubeMX enviroment.
 
-As for an example, one can use:
+The PWM duty cycle (as a percentage) is set by the CRR, following the equation:
+
+PWM_DUTYCYCLE = CCR_VALUE/(PWM_STEPS) * 100.
+
+This value is set during program execution. 
+
+As for an example of PWM signal initizalition, one can use:
 
 PWM_FREQUENCY: 72 Khz
 PWM_STEPS: 100
 
-<!---
-Os cálculos utilizados são de acordo com o seguinte:
+Therefore:
 
-Frequência do sinal PWM (desejado): 72kHz
-Passos do sinal PWM (desejado): 100
-Frequência do contador:
-Frequência do contador = (frequência do PWM) * (passos do PWM) = 72k * 100 = 7.2Mhz
+COUNTER_FREQUENCY = PWM_FREQUENCY * PWM_STEPS = 72 kHz * 100 = 7.2 Mhz
 
-Valor de Prescaler
-Prescaler = (frequência do TIMER/ frequência do contador) - 1
+Using the system clock as the chosen timer:
 
-Frequência do TIMER = frequência do TIMER escolhido (no caso, pode ser configurado como equivalente à frequência do clock).
+PRESCALER = TIMER_FREQUENCY/COUNTER_FREQUENCY - 1 = (72 Mhz)/(7.2 Mhz) - 1 = 9
 
-Prescaler = 72Mhz/7.2Mhz -1 = 9
+ARR Value:
+ARR = PWM_STEPS - 1 = 99
 
-Valor de ARR (Autoreload Register):
-ARR = Passos do PWM - 1 = 99
+The Prescaler and ARR values are set on the STMCubeMX environment.
 
-Tais valores de Prescaler e ARR podem ser configurados no ambiente STM32CubeMX.
+In the generated code, the CRR register can be set to define dutycycle. As a PWM resolution of 100 was used, the CRR value is already in terms of percentage value. Then:
 
-No código, utiliza-se O código abaixo para inicialização do sinal PWM no timer e canal correspondentes e ajuste de duty cycle.
+`HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // PWM initialization on channel 2 of timer 2 (PA1 port)`
 
-HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2); // pwm no timer2 e no canal 2 (PA1)
+`TIM2->CCR2 = 50; //duty cycle of 50% when using 100 PWM steps.`
 
-TIM2->CCR2 = 70; //valor de duty cycle. Config max de acordo com ARR
-
-
-
--->
