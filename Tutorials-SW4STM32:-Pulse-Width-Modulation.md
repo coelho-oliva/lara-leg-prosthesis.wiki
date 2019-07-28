@@ -8,15 +8,15 @@ For definining the variables of PWM generation, two registers of the STM32 board
 
 Aditionally, as for the duty cycle definition, a value of PWM resolution must be defined. That means the lowest possible increase in the value of the duty cycle. The PWM reslution, or steps, is set according to the ARR value, as in:
 
-ARR = PWM_STEPS - 1
+**ARR = PWM_STEPS - 1**
 
 The frequency of the PWM signal is then defined by the relation:
 
-PWM_FREQUENCY = COUNTER_FREQUENCY/(PWM_STEPS),
+**PWM_FREQUENCY = COUNTER_FREQUENCY/(PWM_STEPS)**,
 
 where the frequency of the counter is defined by:
 
-COUNTER_FREQUENCY = (TIMER_FREQUENCY)/(PRESCALER + 1).
+**COUNTER_FREQUENCY = (TIMER_FREQUENCY)/(PRESCALER + 1)**.
 
 The timer frequency is set according to the chosen source. The board clock can be used for this purpose.
 
@@ -24,14 +24,14 @@ The prescaler value is a scaling value that can be defined in the STMCubeMX envi
 
 The PWM duty cycle (as a percentage) is set by the CRR, following the equation:
 
-PWM_DUTYCYCLE = CCR_VALUE/(PWM_STEPS) * 100.
+**PWM_DUTYCYCLE = CCR_VALUE/(PWM_STEPS) * 100**.
 
 This value is set during program execution. 
 
 As for an example of PWM signal initizalition, one can use:
 
-PWM_FREQUENCY: 72 Khz
-PWM_STEPS: 100
+_PWM_FREQUENCY: 72 Khz_
+_PWM_STEPS: 100_
 
 Therefore:
 
