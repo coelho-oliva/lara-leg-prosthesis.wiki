@@ -12,4 +12,4 @@ The intent is to guide people to understanding of how the SW4STM32 environment w
 
 * [MPU6050] (YET TO BE DONE)
 * [ENCODER] (YET TO BE DONE)
-* [PWM] (https://github.com/Caduunb/lara-leg-prosthesis/wiki/Tutorials-SW4STM32:-Pulse-Width-Modulation)
+* [PWM](https://github.com/Caduunb/lara-leg-prosthesis/wiki/Tutorials-SW4STM32:-Pulse-Width-Modulation)
