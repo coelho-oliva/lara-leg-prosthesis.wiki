@@ -42,6 +42,7 @@ Using the system clock as the chosen timer:
 **PRESCALER = TIMER_FREQUENCY/COUNTER_FREQUENCY - 1 = (72 Mhz)/(7.2 Mhz) - 1 = 9**
 
 ARR Value:
+
 **ARR = PWM_STEPS - 1 = 99**
 
 The Prescaler and ARR values are set on the STMCubeMX environment.
