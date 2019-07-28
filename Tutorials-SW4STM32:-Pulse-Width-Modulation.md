@@ -25,10 +25,6 @@ As for an example, one can use:
 PWM_FREQUENCY: 72 Khz
 PWM_STEPS: 100
 
-[comment]: <> his is a comment, it will not be included
-[comment]: <> in  the output file unless you use it in
-[comment]: <> a reference style link.
-
 Os cálculos utilizados são de acordo com o seguinte:
 
 Frequência do sinal PWM (desejado): 72kHz
