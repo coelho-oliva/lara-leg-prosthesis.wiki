@@ -23,7 +23,7 @@ Under 'Connectivity' tab, click on SPI2 and configure accordingly:
 * Mode: Full-Duplex Master
 * Hardware NSS Signal: Disable 
 
-Under 'Clock Parameters', use a Prescaler value of 64, so the baud rate is under 1Mhz (specified in the ENCODER's datasheet). The other parameters should be as default. 
+Under 'Clock Parameters', use a Prescaler value of 64, so the baud rate is under 1Mhz (specified in the encoder's datasheet). The other parameters should be as default. 
 
 ## Clock settings
 
