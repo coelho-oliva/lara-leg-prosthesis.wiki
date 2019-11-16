@@ -43,10 +43,23 @@ HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, 1); // LED off (1);
 HAL_Delay(500);
 ```
 
-[comment]: <> (* It should be looking like this:)
+It should be looking like this:
 
-[comment]: <> (```)
-[comment]: <> (```)
+```
+  /* Infinite loop */
+  /* USER CODE BEGIN WHILE */
+  while (1)
+  {
+	/* USER CODE END WHILE */
+
+	/* USER CODE BEGIN 3 */
+	  HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, 0); // LED on (0);
+	  HAL_Delay(500);
+	  HAL_GPIO_WritePin(GPIOC, GPIO_PIN_13, 1); // LED off (1);
+	  HAL_Delay(500);
+  }
+	/* USER CODE END 3 */
+```
 
 ## Building the project
 
@@ -57,7 +70,7 @@ HAL_Delay(500);
 * Head to Run >> Debug configurations >> (tab) Debugger
 * In "Configuration Script", select "User Defined". Click **Apply**.
 * Now search for the configure file (.cfg extension) on the Project Explorer tab. Inside the file, in the line 29, change “reset_config srst_only” for “reset_config trst_only”. This will allow the Blue Pill to apply a reset through software. In the previous settings, the reset would be done through hardware, which would require another pin connection to perform it.
-* Keeping the “connect_assert_srst” command will allow a debug in low power mode.
+*  allow a Keeping the “connect_assert_srst” command willdebug in low power mode.
 
 Section of the configure file modified.
 
