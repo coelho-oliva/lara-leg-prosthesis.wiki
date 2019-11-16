@@ -55,8 +55,8 @@ HAL_Delay(500);
 ## Editing the configure file
 
 * Head to Run >> Debug configurations >> (tab) Debugger
-* In "Configuration Script", select "User Defined". Apply.
-* At the configure file (.cfg extension), change “reset_config srst_only” for “reset_config trst_only”. This will allow the Blue Pill to apply a reset through software. In the previous settings, the reset would be done through hardware, which would require another pin connection to perform it.
+* In "Configuration Script", select "User Defined". Click **Apply**.
+* Now search for the configure file (.cfg extension) on the Project Explorer tab. Inside the file, in the line 29, change “reset_config srst_only” for “reset_config trst_only”. This will allow the Blue Pill to apply a reset through software. In the previous settings, the reset would be done through hardware, which would require another pin connection to perform it.
 * Keeping the “connect_assert_srst” command will allow a debug in low power mode.
 
 Section of the configure file modified.
