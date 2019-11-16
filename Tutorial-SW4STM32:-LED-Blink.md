@@ -91,6 +91,7 @@ set CONNECT_UNDER_RESET 1
     * After building the project, head to Run >> Run as >> ac6 application.
     * Now you can unplug the device and the code will be run normally.
 
-### Note
+### References
 
-You can access the ambient configuration tutorial (necessary software and drivers installation) at (https://github.com/lara-unb/bluepill-STM32F103/blob/master/install_windows.md) and also at (https://www.st.com/en/development-tools/sw4stm32.html).
+- You can access the ambient configuration tutorial (necessary software and drivers installation) at (https://github.com/lara-unb/bluepill-STM32F103/blob/master/install_windows.md) and also at (https://www.st.com/en/development-tools/sw4stm32.html).
+- Tutorial used as basis for this guide: https://www.youtube.com/watch?v=e_NSqz5P8Qk
