@@ -1,8 +1,8 @@
 # Installing STM32CUBEIDE
 
-STM32CUBEIDE is a complete GUI IDE which integrates many useful applications to configure a STM32 board. It can be installed in Windows, Linux (Ubuntu, RedHat, Debian) and Mac OS. 
+STM32CUBEIDE is a complete GUI IDE which integrates many useful applications to configure an STM32 board. It can be installed in Windows, Linux (Ubuntu, RedHat, Debian, Mint) and Mac OS. 
 
-Follow this link: (https://www.st.com/en/development-tools/stm32cubeide.html). It gives a more detailed overview of the IDE. Also, at the bottom of the page, there are many download options. Select the one that applies to your operational system.
+Please follow this link: (https://www.st.com/en/development-tools/stm32cubeide.html). It gives a more detailed overview of the IDE. Also, at the bottom of the page, there are many download options. Select the one that applies.
 
 Extension codes:
 
@@ -10,15 +10,15 @@ DEB: Debian | Lnx: Generic Linux (Linux Mint 19 goes here) | Mac: MacOS | Win: W
 
 --- 
 
-Linux:
+## Installing on Linux:
 
-As soon as the download is complete, extract the .zip file. You may use the GUI (right-click on the file and select "Extract Here") or run the code
+As soon as the download is complete, extract the .zip file. You may use the GUI (right-click on the file and select "Extract Here") or run the code:
 
 ```
 unzip /home/path/to/file/NAMEOFTHEFILE.sh.zip
 ```
 
-Afterwards, access the directory using the terminal, and turn the .sh file into an executable through
+Afterwards, access the directory using the terminal, and turn the .sh file into an executable through:
 
 ```
 chmod +x NAMEOFTHEFILE.sh
@@ -36,4 +36,23 @@ EXAMPLE PATH:
 
 ```
 /home/username/stm32cubeide
+```
+
+By now, you should've STM32CUBEIDE installed on your computer. To run it, follow the path of the installation, and run:
+
+```
+./stm32cubeide
+```
+
+You obviously don't want to do this every time you'll launch STM32CUBEIDE. So you may create an alias. 
+
+Open the bashrc file:
+
+```
+gedit /home/username/.bashrc
+```
+Add the line
+
+```
+alias stm32ide='cd /home/USERNAME/stm32cubeide/ && ./stm32cubeide'
 ```
