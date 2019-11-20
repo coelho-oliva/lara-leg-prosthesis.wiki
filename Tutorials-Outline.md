@@ -6,7 +6,7 @@ The intent is to guide people to understanding of how the SW4STM32 environment w
 
 ## Introduction to SW4STM32
 
-* [IDE Installation]()
+* [IDE Installation](https://github.com/Caduunb/lara-leg-prosthesis/wiki/TUTORIAL:-STM32-IDE-installation)
 * [LED blink](https://github.com/Caduunb/lara-leg-prosthesis/wiki/Tutorial-SW4STM32:-LED-Blink)
 
 ## RLEG code tutorials
